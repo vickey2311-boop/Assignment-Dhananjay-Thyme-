@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Home</title></head>
+<body>
+    <h1 th:text="'Welcome ' + ${username}"></h1>
+    <p th:text="'User ID: ' + ${userId}"></p>
+    <p th:text="'Role: ' + ${role}"></p>
+
+    <form th:action="@{/login}" method="get">
+        <button type="submit">Go to Login</button>
+    </form>
+</body>
+</html>
